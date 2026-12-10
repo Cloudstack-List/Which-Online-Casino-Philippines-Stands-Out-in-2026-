@@ -113,6 +113,9 @@ nav.nav-menu {
   a {
     color: #c80819;
   }
+  a:hover {
+    color: #0E416B
+  }
   section {
     margin-bottom: 20px;
   }
